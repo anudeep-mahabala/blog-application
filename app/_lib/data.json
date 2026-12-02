@@ -13,7 +13,7 @@
       "excerpt": "Learn how modern engineering teams prevent cascading failures using bulkheads, adaptive timeouts, and idempotent APIs.",
       "content": "Distributed systems fail in partial and unpredictable ways. To maintain high availability, engineers must design for failure from day one using circuit breakers, retries with exponential backoff, and strict isolation boundaries...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/distributed-systems-cover.jpg",
+        "url": "img1.jpg",
         "alt": "Diagram showing microservices connected through circuit breakers",
         "width": 1600,
         "height": 900
@@ -53,7 +53,7 @@
       "excerpt": "Minimalism is not about empty white space—it is about prioritizing visual hierarchy, typography, and intentional contrast.",
       "content": "Every visual element on a screen competes for a user's finite cognitive budget. When interfaces rely on heavy borders, excessive drop shadows, and competing accent colors, critical actions get buried...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/minimalist-ui-cover.jpg",
+        "url": "img2.jpg",
         "alt": "Clean editorial dashboard layout showcasing strong typographic hierarchy",
         "width": 1600,
         "height": 900
@@ -93,7 +93,7 @@
       "excerpt": "Adding random indexes slows down writes without fixing slow reads. Here is how to analyze query plans and index intentionally.",
       "content": "A database index trades write overhead and disk storage for dramatically faster read lookups. Understanding how leftmost prefix rules work in composite B-Tree indexes is essential for tuning production workloads...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/sql-indexing-cover.jpg",
+        "url": "img3.jpg",
         "alt": "B-Tree database index structure illustration",
         "width": 1600,
         "height": 900
@@ -133,7 +133,7 @@
       "excerpt": "Constant Slack notifications and back-to-back calls destroy deep work. Learn how writing-first teams ship faster across time zones.",
       "content": "Deep engineering work requires uninterrupted blocks of focus. When teams treat real-time chat as an urgent queue, productivity fragments. Transitioning to structured RFCs creates durable institutional memory...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/async-culture-cover.jpg",
+        "url": "img4.jpg",
         "alt": "Minimalist workspace with notebook and laptop",
         "width": 1600,
         "height": 900
@@ -178,7 +178,7 @@
       "excerpt": "Building a prototype retrieval-augmented generation app takes an afternoon; making it reliable in production requires automated evaluation datasets.",
       "content": "When an LLM hallucinates over retrieved documents, the failure usually starts in the retrieval layer rather than the generator. Separating retrieval metrics like MRR and Recall@K from generation faithfulness isolates root causes...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/rag-evaluation-cover.jpg",
+        "url": "img5.png",
         "alt": "Evaluation pipeline chart comparing retrieval recall and answer faithfulness",
         "width": 1600,
         "height": 900
@@ -218,7 +218,7 @@
       "excerpt": "Perimeter security is obsolete. Protect your endpoints with short-lived tokens, mTLS, and strict schema validation.",
       "content": "Every public API endpoint is continuously scanned by automated bots. Relying solely on API keys leaves systems vulnerable to credential leakage and replay attacks. Implementing scoped OAuth2 tokens and payload validation closes common attack vectors...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/api-security-cover.jpg",
+        "url": "img6.jpg",
         "alt": "Shield icon protecting interconnected API nodes",
         "width": 1600,
         "height": 900
@@ -258,7 +258,7 @@
       "excerpt": "CSS Subgrid allows child elements to inherit track sizing from grandparent grids, solving the classic uneven-card-footer problem.",
       "content": "For years, frontend developers struggled to align headers, body copy, and footers across sibling cards of varying content lengths. With widespread browser support for CSS Subgrid, nested grids can finally participate in parent track sizing...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/css-subgrid-cover.jpg",
+        "url": "img7.png",
         "alt": "Grid lines overlaid on a responsive magazine web layout",
         "width": 1600,
         "height": 900
@@ -298,7 +298,7 @@
       "excerpt": "Compute and storage are easy to forecast, but hidden inter-zone bandwidth charges often surprise scaling infrastructure teams.",
       "content": "During our quarterly FinOps review, we discovered that nearly forty percent of our cloud spend came from cross-availability-zone traffic between chatty services. By co-locating stateful replicas and switching payloads to Zstandard compression...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/cloud-finops-cover.jpg",
+        "url": "img8.jpg",
         "alt": "Line chart showing a 62 percent drop in monthly cloud bandwidth costs",
         "width": 1600,
         "height": 900
@@ -338,7 +338,7 @@
       "excerpt": "Code scales across machines, but clear writing scales across people. Learn simple editing habits to make your technical docs effortless to read.",
       "content": "Senior engineers spend as much time aligning stakeholders and reviewing proposals as they do writing code. A well-structured design document surfaces edge cases before a single line of implementation is written...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/technical-writing-cover.jpg",
+        "url": "img9.jpg",
         "alt": "Annotated technical specification document on a desk",
         "width": 1600,
         "height": 900
@@ -378,7 +378,7 @@
       "excerpt": "Traditional row-oriented warehouses struggle with high-cardinality event streams. Combine Kafka with columnar storage for instant dashboards.",
       "content": "Modern product teams need live visibility into feature adoption and error spikes without waiting for overnight ETL batches. Streaming raw JSON or Protobuf events from Kafka directly into ClickHouse materialized views enables real-time aggregations...",
       "cover_image": {
-        "url": "https://cdn.example.com/images/kafka-clickhouse-cover.jpg",
+        "url": "img10.png",
         "alt": "Data streaming architecture from event producers through Kafka into ClickHouse",
         "width": 1600,
         "height": 900
