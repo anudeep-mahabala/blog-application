@@ -1,6 +1,7 @@
 "use client";
 
 import { Blog } from "../_types/Blog";
+import Link from "next/link";
 
 export default function Blogs({ blog }: { blog: Blog }) {
   return (
@@ -18,11 +19,20 @@ export default function Blogs({ blog }: { blog: Blog }) {
       <p className="text-slate-500">{blog.excerpt}</p>
       <div className="flex gap-3">
         {blog.tags.map((tag) => (
-          <div className="border border-purple-500 bg-white text-black rounded-xl text-xs px-3 py-1 ">
+          <div
+            className="border border-purple-500 bg-white text-black rounded-xl text-xs px-3 py-1"
+            key={tag}
+          >
             {tag}
           </div>
         ))}
       </div>
+      <Link
+        className="px-3 py-1 border-3 bg-white text-black rounded-3xl self-start hover:bg-amber-400 transition-colors duration-500 ease-in-out"
+        href={`/blog/${blog.slug}`}
+      >
+        Read more
+      </Link>
     </div>
   );
 }
