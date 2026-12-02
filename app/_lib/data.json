@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "total_posts": 10,
+    "schema_version": "1.0",
+    "generated_at": "2026-12-02T09:23:00Z"
+  },
+  "blogs": [
+    {
+      "id": "post_001",
+      "slug": "building-resilient-distributed-systems",
+      "title": "Building Resilient Distributed Systems in 2026",
+      "subtitle": "Practical patterns for fault tolerance, circuit breakers, and graceful degradation.",
+      "excerpt": "Learn how modern engineering teams prevent cascading failures using bulkheads, adaptive timeouts, and idempotent APIs.",
+      "content": "Distributed systems fail in partial and unpredictable ways. To maintain high availability, engineers must design for failure from day one using circuit breakers, retries with exponential backoff, and strict isolation boundaries...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/distributed-systems-cover.jpg",
+        "alt": "Diagram showing microservices connected through circuit breakers",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_101",
+        "name": "Aarav Sharma",
+        "role": "Principal Backend Architect",
+        "avatar_url": "https://cdn.example.com/avatars/aarav-sharma.png",
+        "bio": "Designs high-throughput cloud infrastructure and writes about distributed consensus."
+      },
+      "category": "Software Engineering",
+      "tags": ["Distributed Systems", "Architecture", "Backend", "Reliability"],
+      "status": "published",
+      "is_featured": true,
+      "reading_time_minutes": 8,
+      "word_count": 1720,
+      "published_at": "2026-11-18T08:30:00Z",
+      "updated_at": "2026-11-20T14:15:00Z",
+      "engagement": {
+        "views": 14820,
+        "likes": 642,
+        "comments_count": 38,
+        "bookmarks": 419
+      },
+      "seo": {
+        "meta_title": "Building Resilient Distributed Systems | Engineering Blog",
+        "meta_description": "A complete guide to fault-tolerant microservices patterns including circuit breakers and retries.",
+        "canonical_url": "https://example.com/blog/building-resilient-distributed-systems"
+      }
+    },
+    {
+      "id": "post_002",
+      "slug": "minimalist-ui-design-principles",
+      "title": "Minimalist UI Design: Clarity Over Decoration",
+      "subtitle": "Why removing visual noise increases user comprehension and conversion.",
+      "excerpt": "Minimalism is not about empty white space—it is about prioritizing visual hierarchy, typography, and intentional contrast.",
+      "content": "Every visual element on a screen competes for a user's finite cognitive budget. When interfaces rely on heavy borders, excessive drop shadows, and competing accent colors, critical actions get buried...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/minimalist-ui-cover.jpg",
+        "alt": "Clean editorial dashboard layout showcasing strong typographic hierarchy",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_102",
+        "name": "Elena Rostova",
+        "role": "Lead Product Designer",
+        "avatar_url": "https://cdn.example.com/avatars/elena-rostova.png",
+        "bio": "Specializes in design systems, accessibility, and typography-driven interfaces."
+      },
+      "category": "Product Design",
+      "tags": ["UI/UX", "Design Systems", "Typography", "Accessibility"],
+      "status": "published",
+      "is_featured": false,
+      "reading_time_minutes": 6,
+      "word_count": 1240,
+      "published_at": "2026-11-12T10:00:00Z",
+      "updated_at": "2026-11-12T10:00:00Z",
+      "engagement": {
+        "views": 9310,
+        "likes": 510,
+        "comments_count": 21,
+        "bookmarks": 385
+      },
+      "seo": {
+        "meta_title": "Minimalist UI Design Principles for Modern Apps",
+        "meta_description": "Discover how visual hierarchy, spacing, and typography improve usability.",
+        "canonical_url": "https://example.com/blog/minimalist-ui-design-principles"
+      }
+    },
+    {
+      "id": "post_003",
+      "slug": "sql-indexing-strategies-explained",
+      "title": "SQL Indexing Strategies That Actually Speed Up Queries",
+      "subtitle": "Understanding B-Trees, composite indexes, and covering queries.",
+      "excerpt": "Adding random indexes slows down writes without fixing slow reads. Here is how to analyze query plans and index intentionally.",
+      "content": "A database index trades write overhead and disk storage for dramatically faster read lookups. Understanding how leftmost prefix rules work in composite B-Tree indexes is essential for tuning production workloads...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/sql-indexing-cover.jpg",
+        "alt": "B-Tree database index structure illustration",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_103",
+        "name": "Marcus Vance",
+        "role": "Staff Database Engineer",
+        "avatar_url": "https://cdn.example.com/avatars/marcus-vance.png",
+        "bio": "PostgreSQL contributor focused on query optimization and storage internals."
+      },
+      "category": "Databases",
+      "tags": ["PostgreSQL", "SQL", "Performance", "Database Indexing"],
+      "status": "published",
+      "is_featured": true,
+      "reading_time_minutes": 11,
+      "word_count": 2380,
+      "published_at": "2026-11-05T13:45:00Z",
+      "updated_at": "2026-11-09T09:20:00Z",
+      "engagement": {
+        "views": 22450,
+        "likes": 1120,
+        "comments_count": 64,
+        "bookmarks": 980
+      },
+      "seo": {
+        "meta_title": "SQL Indexing Strategies Explained | Database Engineering",
+        "meta_description": "Master composite indexes, partial indexes, and EXPLAIN ANALYZE in PostgreSQL.",
+        "canonical_url": "https://example.com/blog/sql-indexing-strategies-explained"
+      }
+    },
+    {
+      "id": "post_004",
+      "slug": "sustainable-remote-engineering-culture",
+      "title": "How Asynchronous Communication Saves Remote Engineering Teams",
+      "subtitle": "Replacing status meetings with clear written RFCs and decision logs.",
+      "excerpt": "Constant Slack notifications and back-to-back calls destroy deep work. Learn how writing-first teams ship faster across time zones.",
+      "content": "Deep engineering work requires uninterrupted blocks of focus. When teams treat real-time chat as an urgent queue, productivity fragments. Transitioning to structured RFCs creates durable institutional memory...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/async-culture-cover.jpg",
+        "alt": "Minimalist workspace with notebook and laptop",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_104",
+        "name": "Priya Nair",
+        "role": "VP of Engineering",
+        "avatar_url": "https://cdn.example.com/avatars/priya-nair.png",
+        "bio": "Leads globally distributed engineering organizations across four continents."
+      },
+      "category": "Engineering Leadership",
+      "tags": [
+        "Remote Work",
+        "Engineering Culture",
+        "Productivity",
+        "Management"
+      ],
+      "status": "published",
+      "is_featured": false,
+      "reading_time_minutes": 7,
+      "word_count": 1510,
+      "published_at": "2026-10-28T07:15:00Z",
+      "updated_at": "2026-10-28T07:15:00Z",
+      "engagement": {
+        "views": 7890,
+        "likes": 430,
+        "comments_count": 29,
+        "bookmarks": 275
+      },
+      "seo": {
+        "meta_title": "Async Communication for Remote Engineering Teams",
+        "meta_description": "Practical frameworks for reducing meeting fatigue and improving engineering focus.",
+        "canonical_url": "https://example.com/blog/sustainable-remote-engineering-culture"
+      }
+    },
+    {
+      "id": "post_005",
+      "slug": "evaluating-rag-pipelines-in-production",
+      "title": "Evaluating RAG Pipelines Beyond Vibes and Manual Spot Checks",
+      "subtitle": "Measuring retrieval precision, faithfulness, and context relevance systematically.",
+      "excerpt": "Building a prototype retrieval-augmented generation app takes an afternoon; making it reliable in production requires automated evaluation datasets.",
+      "content": "When an LLM hallucinates over retrieved documents, the failure usually starts in the retrieval layer rather than the generator. Separating retrieval metrics like MRR and Recall@K from generation faithfulness isolates root causes...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/rag-evaluation-cover.jpg",
+        "alt": "Evaluation pipeline chart comparing retrieval recall and answer faithfulness",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_105",
+        "name": "Dr. Kenji Takahashi",
+        "role": "Applied AI Researcher",
+        "avatar_url": "https://cdn.example.com/avatars/kenji-takahashi.png",
+        "bio": "Focuses on information retrieval, search relevance, and LLM evaluation benchmarks."
+      },
+      "category": "Artificial Intelligence",
+      "tags": ["AI", "RAG", "Search", "Evaluation", "LLMs"],
+      "status": "published",
+      "is_featured": true,
+      "reading_time_minutes": 10,
+      "word_count": 2150,
+      "published_at": "2026-10-19T15:00:00Z",
+      "updated_at": "2026-10-22T11:40:00Z",
+      "engagement": {
+        "views": 19400,
+        "likes": 975,
+        "comments_count": 52,
+        "bookmarks": 810
+      },
+      "seo": {
+        "meta_title": "Evaluating RAG Pipelines in Production | AI Engineering",
+        "meta_description": "Learn how to benchmark retrieval quality and response faithfulness in RAG systems.",
+        "canonical_url": "https://example.com/blog/evaluating-rag-pipelines-in-production"
+      }
+    },
+    {
+      "id": "post_006",
+      "slug": "zero-trust-api-security-checklist",
+      "title": "A Practical Zero-Trust Security Checklist for Public APIs",
+      "subtitle": "Hardening authentication, rate limiting, and service-to-service authorization.",
+      "excerpt": "Perimeter security is obsolete. Protect your endpoints with short-lived tokens, mTLS, and strict schema validation.",
+      "content": "Every public API endpoint is continuously scanned by automated bots. Relying solely on API keys leaves systems vulnerable to credential leakage and replay attacks. Implementing scoped OAuth2 tokens and payload validation closes common attack vectors...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/api-security-cover.jpg",
+        "alt": "Shield icon protecting interconnected API nodes",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_106",
+        "name": "Sofia Lindqvist",
+        "role": "Principal Security Engineer",
+        "avatar_url": "https://cdn.example.com/avatars/sofia-lindqvist.png",
+        "bio": "Advises cloud-native companies on application security and zero-trust architecture."
+      },
+      "category": "Cybersecurity",
+      "tags": ["Security", "APIs", "Zero Trust", "OAuth2"],
+      "status": "published",
+      "is_featured": false,
+      "reading_time_minutes": 9,
+      "word_count": 1890,
+      "published_at": "2026-10-11T09:10:00Z",
+      "updated_at": "2026-10-14T16:05:00Z",
+      "engagement": {
+        "views": 11230,
+        "likes": 590,
+        "comments_count": 19,
+        "bookmarks": 540
+      },
+      "seo": {
+        "meta_title": "Zero-Trust API Security Checklist for Developers",
+        "meta_description": "Actionable security practices for securing REST and GraphQL APIs.",
+        "canonical_url": "https://example.com/blog/zero-trust-api-security-checklist"
+      }
+    },
+    {
+      "id": "post_007",
+      "slug": "css-grid-subgrid-modern-layouts",
+      "title": "Mastering CSS Grid and Subgrid for Complex Editorial Layouts",
+      "subtitle": "Aligning nested card components effortlessly without fragile JavaScript hacks.",
+      "excerpt": "CSS Subgrid allows child elements to inherit track sizing from grandparent grids, solving the classic uneven-card-footer problem.",
+      "content": "For years, frontend developers struggled to align headers, body copy, and footers across sibling cards of varying content lengths. With widespread browser support for CSS Subgrid, nested grids can finally participate in parent track sizing...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/css-subgrid-cover.jpg",
+        "alt": "Grid lines overlaid on a responsive magazine web layout",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_102",
+        "name": "Elena Rostova",
+        "role": "Lead Product Designer",
+        "avatar_url": "https://cdn.example.com/avatars/elena-rostova.png",
+        "bio": "Specializes in design systems, accessibility, and typography-driven interfaces."
+      },
+      "category": "Frontend Development",
+      "tags": ["CSS", "Frontend", "Web Design", "Responsive Layout"],
+      "status": "published",
+      "is_featured": false,
+      "reading_time_minutes": 5,
+      "word_count": 1080,
+      "published_at": "2026-10-03T11:30:00Z",
+      "updated_at": "2026-10-03T11:30:00Z",
+      "engagement": {
+        "views": 8450,
+        "likes": 470,
+        "comments_count": 15,
+        "bookmarks": 360
+      },
+      "seo": {
+        "meta_title": "Mastering CSS Grid and Subgrid | Frontend Guide",
+        "meta_description": "Learn how to use CSS Subgrid for clean, aligned responsive component layouts.",
+        "canonical_url": "https://example.com/blog/css-grid-subgrid-modern-layouts"
+      }
+    },
+    {
+      "id": "post_008",
+      "slug": "reducing-cloud-egress-costs",
+      "title": "How We Cut Our Cloud Data Transfer Bill by 62%",
+      "subtitle": "Auditing cross-AZ traffic, compression formats, and edge caching strategies.",
+      "excerpt": "Compute and storage are easy to forecast, but hidden inter-zone bandwidth charges often surprise scaling infrastructure teams.",
+      "content": "During our quarterly FinOps review, we discovered that nearly forty percent of our cloud spend came from cross-availability-zone traffic between chatty services. By co-locating stateful replicas and switching payloads to Zstandard compression...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/cloud-finops-cover.jpg",
+        "alt": "Line chart showing a 62 percent drop in monthly cloud bandwidth costs",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_101",
+        "name": "Aarav Sharma",
+        "role": "Principal Backend Architect",
+        "avatar_url": "https://cdn.example.com/avatars/aarav-sharma.png",
+        "bio": "Designs high-throughput cloud infrastructure and writes about distributed consensus."
+      },
+      "category": "Cloud & DevOps",
+      "tags": ["FinOps", "Cloud Computing", "Cost Optimization", "Networking"],
+      "status": "published",
+      "is_featured": false,
+      "reading_time_minutes": 8,
+      "word_count": 1650,
+      "published_at": "2026-09-24T14:00:00Z",
+      "updated_at": "2026-09-26T08:45:00Z",
+      "engagement": {
+        "views": 16300,
+        "likes": 820,
+        "comments_count": 44,
+        "bookmarks": 612
+      },
+      "seo": {
+        "meta_title": "Cutting Cloud Data Transfer & Egress Costs by 62%",
+        "meta_description": "A case study on reducing cross-AZ networking and cloud egress expenses.",
+        "canonical_url": "https://example.com/blog/reducing-cloud-egress-costs"
+      }
+    },
+    {
+      "id": "post_009",
+      "slug": "technical-writing-for-software-engineers",
+      "title": "Technical Writing Is a Career Multiplier for Engineers",
+      "subtitle": "How clear documentation, design docs, and postmortems amplify your impact.",
+      "excerpt": "Code scales across machines, but clear writing scales across people. Learn simple editing habits to make your technical docs effortless to read.",
+      "content": "Senior engineers spend as much time aligning stakeholders and reviewing proposals as they do writing code. A well-structured design document surfaces edge cases before a single line of implementation is written...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/technical-writing-cover.jpg",
+        "alt": "Annotated technical specification document on a desk",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_104",
+        "name": "Priya Nair",
+        "role": "VP of Engineering",
+        "avatar_url": "https://cdn.example.com/avatars/priya-nair.png",
+        "bio": "Leads globally distributed engineering organizations across four continents."
+      },
+      "category": "Career Growth",
+      "tags": ["Technical Writing", "Career", "Documentation", "Communication"],
+      "status": "published",
+      "is_featured": false,
+      "reading_time_minutes": 6,
+      "word_count": 1310,
+      "published_at": "2026-09-15T06:50:00Z",
+      "updated_at": "2026-09-15T06:50:00Z",
+      "engagement": {
+        "views": 12740,
+        "likes": 715,
+        "comments_count": 33,
+        "bookmarks": 502
+      },
+      "seo": {
+        "meta_title": "Technical Writing for Software Engineers | Career Guide",
+        "meta_description": "Improve your design docs, RFCs, and engineering documentation with practical writing habits.",
+        "canonical_url": "https://example.com/blog/technical-writing-for-software-engineers"
+      }
+    },
+    {
+      "id": "post_010",
+      "slug": "event-driven-analytics-with-kafka-and-clickhouse",
+      "title": "Real-Time Product Analytics with Kafka and ClickHouse",
+      "subtitle": "Ingesting millions of user events per minute with sub-second query latency.",
+      "excerpt": "Traditional row-oriented warehouses struggle with high-cardinality event streams. Combine Kafka with columnar storage for instant dashboards.",
+      "content": "Modern product teams need live visibility into feature adoption and error spikes without waiting for overnight ETL batches. Streaming raw JSON or Protobuf events from Kafka directly into ClickHouse materialized views enables real-time aggregations...",
+      "cover_image": {
+        "url": "https://cdn.example.com/images/kafka-clickhouse-cover.jpg",
+        "alt": "Data streaming architecture from event producers through Kafka into ClickHouse",
+        "width": 1600,
+        "height": 900
+      },
+      "author": {
+        "id": "auth_103",
+        "name": "Marcus Vance",
+        "role": "Staff Database Engineer",
+        "avatar_url": "https://cdn.example.com/avatars/marcus-vance.png",
+        "bio": "PostgreSQL contributor focused on query optimization and storage internals."
+      },
+      "category": "Data Engineering",
+      "tags": ["Kafka", "ClickHouse", "Real-Time Analytics", "Data Pipelines"],
+      "status": "draft",
+      "is_featured": false,
+      "reading_time_minutes": 12,
+      "word_count": 2540,
+      "published_at": null,
+      "updated_at": "2026-12-01T18:10:00Z",
+      "engagement": {
+        "views": 0,
+        "likes": 0,
+        "comments_count": 0,
+        "bookmarks": 0
+      },
+      "seo": {
+        "meta_title": "Real-Time Analytics with Kafka and ClickHouse",
+        "meta_description": "Architecture guide for building low-latency streaming analytics pipelines.",
+        "canonical_url": "https://example.com/blog/event-driven-analytics-with-kafka-and-clickhouse"
+      }
+    }
+  ]
+}
